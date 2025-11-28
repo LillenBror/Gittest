@@ -1,0 +1,17 @@
+body {
+  margin: 0;
+  padding: 20px;
+  box-sizing: border-box;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+
+
+#spelCanvas {
+border-style: solid;
+background-color: rgb(179, 57, 57);
+}
